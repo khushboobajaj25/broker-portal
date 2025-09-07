@@ -1,25 +1,23 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from 'react';
+import Header from './components/Header/Header';
+import AdminDashboard from './pages/AdminDashboard';
+
+const clients = ['All Clients', 'Client1', 'Client2']; // Replace with dynamic data if needed
 
 function App() {
+  const [selectedClient, setSelectedClient] = useState(clients[0]);
+ 
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Header
+        selectedClient={selectedClient}
+        setSelectedClient={setSelectedClient}
+        clients={clients}
+      />
+      <AdminDashboard selectedClient={selectedClient} />
+      
+    </>
   );
 }
 

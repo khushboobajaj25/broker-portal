@@ -1,0 +1,73 @@
+.dialog-paper {
+    border-radius: 8px;
+  }
+  
+  .dialog-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .close-button {
+    color: grey;
+  }
+  
+  .dialog-content {
+    padding: 24px !important;
+    background-color: #f9f9f9;
+  }
+
+  .dialog-content .MuiStack-root {
+    width: 100%;
+  }
+  
+  .transaction-toggle {
+    margin-bottom: 16px;
+  }
+
+  .MuiTextField-root, .MuiAutocomplete-root {
+    width: 100%;
+  }
+
+  .MuiDialogContent-root {
+    overflow-y: auto;
+    max-height: calc(100vh - 200px);
+  }
+
+  .MuiStack-root > .MuiTextField-root,
+  .MuiStack-root > .MuiAutocomplete-root {
+    flex: 1;
+  }
+  
+  .toggle-buy.Mui-selected {
+    background-color: #4caf50 !important;
+    color: white !important;
+  }
+  
+  .toggle-sell.Mui-selected {
+    background-color: #f44336 !important;
+    color: white !important;
+  }
+  
+  .dialog-actions {
+    padding: 16px 24px;
+    border-top: 1px solid #e0e0e0;
+    background-color: #fff;
+  }
+  
+  .cancel-button {
+    color: #333;
+    border-color: #ccc;
+  }
+  
+  .place-order-btn {
+    background-color: #1976d2;
+  }
+  
+  .place-order-btn:hover {
+    background-color: #1565c0;
+  }
+  
+  

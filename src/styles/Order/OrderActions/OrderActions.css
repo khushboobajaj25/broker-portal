@@ -1,0 +1,41 @@
+.order-actions-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 16px 32px;
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: #fff;
+}
+
+.order-actions-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.place-order-button {
+  background-color: #1a237e !important;
+  color: white !important;
+  text-transform: none !important;
+  border-radius: 8px !important;
+}
+
+.modify-order-button {
+  color: #1a237e !important;
+  border-color: #1a237e !important;
+  text-transform: none !important;
+  border-radius: 8px !important;
+}
+
+.cancel-selected-button {
+  background-color: #fbe9e7 !important;
+  color: #d84315 !important;
+  text-transform: none !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+}
+
+.cancel-selected-button.Mui-disabled {
+  background-color: #f5f5f5 !important;
+  color: #bdbdbd !important;
+}

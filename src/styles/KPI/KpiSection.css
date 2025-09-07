@@ -1,0 +1,67 @@
+/* KPI Section Container */
+.kpi-section-container {
+  width: 100%;
+  max-width: 1400px;
+  /* margin: 0 auto; */
+  padding: 0 24px;
+}
+
+/* KPI Section Title */
+.kpi-section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+/* KPI Cards Row */
+/* KPI Section: always left-aligned, single row, responsive */
+.kpi-section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 24px 0 16px 0;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+}
+.kpi-section::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+/* Responsive KPI Section: wraps cards, no horizontal scrolling */
+.kpi-section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 0;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+/* Responsive KPI Section: fills width, centers horizontally, cards left-aligned */
+.kpi-section {
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+}
+.kpi-section::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+@media (max-width: 900px) {
+  .kpi-section {
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px 12px;
+  }
+}
